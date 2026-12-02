@@ -25,19 +25,8 @@
  "extraImages": {
   "hero": [],
   "banner": [],
-  "tour1": [
-   {
-    "src": "uploads/tour1-mwpmw3lc-vxj6.jpg"
-   },
-   {
-    "src": "uploads/tour1-mwpmw6iq-n5mp.jpg"
-   }
-  ],
-  "tour2": [
-   {
-    "src": "uploads/tour2-mwpn2x8k-hxbc.jpg"
-   }
-  ],
+  "tour1": [],
+  "tour2": [],
   "tour3": [],
   "tour4": [],
   "gallery": [
